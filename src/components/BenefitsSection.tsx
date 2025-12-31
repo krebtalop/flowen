@@ -6,8 +6,7 @@ import {
   TrendingUp, 
   Shield, 
   Users, 
-  Zap,
-  ArrowRight
+  Zap
 } from 'lucide-react';
 
 const BenefitsSection: React.FC = () => {

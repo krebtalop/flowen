@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#flowGradient)" opacity="0.1"/>
+  <path d="M16 24L24 16L32 24L40 16L48 24" stroke="url(#flowGradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 40L24 32L32 40L40 32L48 40" stroke="url(#flowGradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="4" fill="url(#flowGradient)"/>
+</svg>

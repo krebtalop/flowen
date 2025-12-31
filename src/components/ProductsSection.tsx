@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Zap, Database, Mail, Calendar, BarChart, ShoppingCart, MessageSquare, X } from 'lucide-react';
+import { Database, Mail, Calendar, BarChart, ShoppingCart, MessageSquare, X } from 'lucide-react';
 
 const ProductsSection: React.FC = () => {
   const [selectedProduct, setSelectedProduct] = useState<any>(null);
